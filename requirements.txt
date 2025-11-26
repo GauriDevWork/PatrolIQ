@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+streamlit
+mlflow
+geopandas
+folium
+umap-learn
+jinja2

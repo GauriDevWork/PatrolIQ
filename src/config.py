@@ -1,0 +1,1 @@
+DATA_RAW = 'data/raw/chicago_crimes.csv'\nDATA_PROCESSED = 'data/processed/processed.csv'\n
